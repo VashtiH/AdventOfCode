@@ -1,4 +1,4 @@
-from utility import file_as_line_without_newlines\
+from utility import file_as_line_without_newlines
 
 # Set this to toggle between test input and puzzle input
 test = False
