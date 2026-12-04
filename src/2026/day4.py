@@ -27,6 +27,7 @@ def get_instruction_count(line):
             if not len(set(line[index::instr_len]) - {'?'}) <= 1:
                 # If the set contains multiple non-'?' characters, this is not a valid instruction.
                 is_valid = False
+                break
         # If all checks for this instruction are valid, return the found instruction length.
         if is_valid:
             return instr_len

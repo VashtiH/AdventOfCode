@@ -72,7 +72,7 @@ def count_squares2(coordinates, x, y, checked_squares):
         # Point 1 is stored as the given x, y for clarity
         point1 = (x, y)
         # If the given x, y is the same as the current point, or the current point's x value is less than the given, continue
-        if point1 == point2 or point2[0] < x:
+        if point1 == point2 or point2[0] < x or point2[1] > y:
             continue
 
         # Calculate the third point's position using X2 - (Y2 - Y1), Y2 + (X2 - X)
