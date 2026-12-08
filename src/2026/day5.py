@@ -1,4 +1,5 @@
 from utility import file_as_line_without_newlines
+from collections import deque
 
 # Set this to toggle between test input and puzzle input
 test = False
@@ -93,12 +94,12 @@ count1 = sum(values)
 # Re-initialize values
 values = set()
 # Initialize the search list
-search = [0]
+search = deque([0])
 
 # Do a breadth-first search
-while len(search) > 0:
-    # Starts at the oldest value in the queue
-    start_value = search.pop()
+while search:
+    # Gets the most recent value added to the queue
+    start_value = search.popleft()
     # For each button in the list...
     for button in button_list:
         # Find the next value reached using this button
