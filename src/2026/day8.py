@@ -1,5 +1,4 @@
 from utility import file_as_list
-import sys
 
 # Set this to toggle between test input and puzzle input
 test = False

@@ -1,6 +1,4 @@
 from utility import file_as_list
-from fractions import Fraction
-import more_itertools
 import z3
 
 # Set this to toggle between test input and puzzle input
@@ -39,7 +37,7 @@ def get_or_create(loc):
 list_of_strings = file_as_list(file_name)
 
 # For each line in the list...
-for line in list_of_strings:
+for index, line in enumerate(list_of_strings):
     # Split the line with spaces as the delimiter
     split_line = line.split()
     # The designated location is the first value in the split line
