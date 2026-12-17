@@ -12,7 +12,7 @@ else:
 
 
 # Part 1 count
-count1 = 2026
+count1 = 0
 # Part 2 count
 count2 = 0
 
@@ -30,6 +30,7 @@ def do_operation(count, e):
 
 # Read the file into a list of strings
 list_of_strings = file_as_list(file_name)
+starting_value = 2026
 
 Equation = namedtuple('Equation', ['op', 'val', 'comp', 'cval'])
 equations = []
@@ -38,10 +39,11 @@ for l in list_of_strings:
     line = l.split()
     equations.append(Equation(line[3], int(line[4]) if '+' == line[3] else int(line[2]), line[-2] if 'if' in l else None, int(line[-1]) if 'if' in l else None))
 
+count1 += starting_value
 for equation in equations:
     count1 = do_operation(count1, equation)
 
-ranges = [(2026,2026)]
+ranges = [(starting_value,starting_value)]
 for e in reversed(equations):
     cur = ranges
     ranges = []
