@@ -2,7 +2,7 @@ from utility import file_as_grid
 from collections import deque
 
 # Set this to toggle between test input and puzzle input
-test = True
+test = False
 
 if test:
     file_name = 'input\\day10_test.txt'
